@@ -1,0 +1,131 @@
+/* ==================================================
+   Narenji Home – Brand Styling
+   PaperMod-safe | Light & Dark | Markdown-based
+   ================================================== */
+
+/* ---------- Brand variables (Light) ---------- */
+:root {
+  --nh-accent: #D97706;      /* CTA / لینک */
+  --nh-heading: #6B8E4E;     /* تیترها */
+  --nh-soft-bg: #FEF3C7;     /* بک مکث */
+  --nh-text: #3F3F46;       /* متن اصلی */
+}
+
+/* ---------- Brand variables (Dark) ---------- */
+html[data-theme="dark"] {
+  --nh-accent: #FBBF24;      /* نارنجی گرم شب */
+  --nh-heading: #9BBF7A;     /* سبز زیتونی نرم */
+  --nh-soft-bg: #1F1C16;     /* بک تیره‌ی گرم */
+  --nh-text: #E5E7EB;       /* متن روشن */
+}
+
+/* ==================================================
+   Base text
+   ================================================== */
+
+.post-content {
+  color: var(--nh-text);
+  line-height: 1.95;
+}
+
+/* ==================================================
+   Headings – هدایت‌کننده و امن
+   ================================================== */
+
+.post-content h2 {
+  color: var(--nh-heading);
+  margin-top: 2.5rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid rgba(127,127,127,0.25);
+}
+
+.post-content h3 {
+  color: var(--nh-text);
+  margin-top: 2rem;
+}
+
+/* ==================================================
+   Lists – خوانا و آرام
+   ================================================== */
+
+.post-content ul {
+  padding-inline-start: 1.2rem;
+}
+
+.post-content li {
+  margin-bottom: 0.4rem;
+}
+
+/* ==================================================
+   Blockquotes – مکث‌های احساسی
+   ================================================== */
+
+.post-content blockquote {
+  border-inline-start: 4px solid var(--nh-accent);
+  background: var(--nh-soft-bg);
+  padding: 0.9rem 1.1rem;
+  border-radius: 10px;
+  margin: 2rem 0;
+}
+
+/* Dark refinement */
+html[data-theme="dark"] .post-content blockquote {
+  background: rgba(251,191,36,0.08);
+}
+
+/* ==================================================
+   Emphasis – تأکید بدون فشار
+   ================================================== */
+
+.post-content strong {
+  color: var(--nh-accent);
+  font-weight: 500;
+}
+
+/* ==================================================
+   Links – CTA نرم و دعوت‌کننده
+   ================================================== */
+
+.post-content a {
+  color: var(--nh-accent);
+  font-weight: 500;
+  text-decoration-thickness: 1px;
+}
+
+.post-content a:hover {
+  opacity: 0.85;
+}
+
+/* ==================================================
+   Images – گرم و دوستانه
+   ================================================== */
+
+.post-content img {
+  border-radius: 16px;
+  margin: 1.8rem 0;
+}
+
+/* ==================================================
+   Horizontal rules – جداکننده‌ی تنفسی
+   ================================================== */
+
+.post-content hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(
+    to inline-end,
+    transparent,
+    var(--nh-soft-bg),
+    transparent
+  );
+  margin: 3rem 0;
+}
+
+html[data-theme="dark"] .post-content hr {
+  background: linear-gradient(
+    to inline-end,
+    transparent,
+    rgba(251,191,36,0.35),
+    transparent
+  );
+}
