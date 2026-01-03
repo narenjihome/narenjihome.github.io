@@ -1,0 +1,33 @@
+baseURL: "/"
+languageCode: "fa-ir"
+defaultContentLanguage: "fa"
+title: "خانه نارنجی | دوره‌های روانشناسی"
+enableRobotsTXT: true
+theme: "papermod"
+
+params:
+  description: "دوره‌های آنلاین روانشناسی با رویکرد کاربردی"
+  author: "Narenji Home"
+
+  label:
+    icon: "/pictures/logo.jpeg"
+    text: "خانه نارنجی"
+    iconHeight: 35
+
+  profileMode:
+    enabled: true
+    title: "خانه نارنجی"
+    subtitle: "خانه روانشناسی"
+    imageUrl: "/pictures/logo.jpeg"
+    imageWidth: 120
+    imageHeight: 120
+
+  socialIcons:
+    - name: "instagram"
+      url: "https://www.instagram.com/narenji.home/"
+    - name: "telegram"
+      url: "https://t.me/Narenji_home"
+
+caches:
+  images:
+    dir: ":cacheDir/images"
