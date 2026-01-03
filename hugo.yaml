@@ -22,11 +22,16 @@ params:
     imageWidth: 120
     imageHeight: 120
 
+    buttons:
+        - name: دوره‌ها
+          url: "/courses/"
+          
   socialIcons:
     - name: "instagram"
       url: "https://www.instagram.com/narenji.home/"
     - name: "telegram"
       url: "https://t.me/Narenji_home"
+  
 
 caches:
   images:
